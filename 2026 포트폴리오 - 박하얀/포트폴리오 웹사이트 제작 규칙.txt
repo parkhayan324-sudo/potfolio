@@ -1,0 +1,31 @@
+포트폴리오 웹사이트 제작 규칙
+
+sns contant
+card news Design
+website Design
+Banner Design
+shopping Detail page design
+
+
+메인 텍스트 Playfair Display bold, regular
+
+본문,  스티키 텍스트 noto serif semi bold, regular
+
+
+#F0D9CC(메인 텍스트) 
+#B8A79D(포인트 컬러)
+#EFEFEA (흰색 텍스트)
+111111 (검정 텍스트)
+
+
+
+   h1 {font-size: 70px;}
+    h2 {font-size: 50px;}
+    h4 { font-size: 25px;}
+     h6 {font-size: 14px;}
+
+    p {font-size: 14px;
+        line-height: 22px;
+        opacity: 0.6;
+    }
+

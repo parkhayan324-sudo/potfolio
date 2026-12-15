@@ -1,0 +1,39 @@
+20261203 포트폴리오 제작 
+#FFF8D5 배색 연한노랑 메인 배경
+#441910 포인트 브라운 헤더 배경
+#F4F4F4 화이트 계열
+#1b1b1b 블랙계열
+#C86D3B 스크롤 배경 버튼 배경컬러
+
+30
+24
+14
+10
+
+
+
+
+DM Serif Display
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+</style>
+
+font-family: "DM Serif Display", serif;
+
+
+Paperozi
+
+@import url('https://cdn.jsdelivr.net/gh/yellopencil/yellopencil-webfonts@v1.17.0/fonts/paperlogy/Paperlogy-1Thin.woff2') format('woff2');
+
+font-family: 'Paperozi', sans-serif 
+
+
+
+    font-family: 'Paperozi';
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-2ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-display: swap;
